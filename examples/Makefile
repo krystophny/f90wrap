@@ -42,6 +42,7 @@ EXAMPLES = \
 	issue353_selected_kind \
 	issue357_name_conflict \
 	issue369_optional_present \
+	issue371_optional_complex \
 	issue41_abstract_classes \
 	keep_single_interface \
 	keyword_renaming_issue160 \
