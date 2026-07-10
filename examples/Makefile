@@ -42,6 +42,7 @@ EXAMPLES = \
 	issue353_selected_kind \
 	issue357_name_conflict \
 	issue369_optional_present \
+	issue378_flang_handle_size \
 	issue41_abstract_classes \
 	keep_single_interface \
 	keyword_renaming_issue160 \
